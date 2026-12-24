@@ -3,17 +3,25 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "react": "^16.4.2",
-    "react-dom": "^16.4.2",
-    "react-fontawesome": "^1.6.1",
-    "react-router-dom": "^4.3.1",
-    "react-scripts": "1.1.4"
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "prop-types": "15.8.1",
+    "react-router-dom": "5.3.4",
+    "react-fontawesome": "1.7.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "start": "vite",
+    "build": "vite build",
+    "test": "vitest run --environment jsdom",
+    "preview": "vite preview"
   },
-   "homepage" : "http://www.weibenfalk.com/react_rmdb/"
+  "homepage": "http://www.weibenfalk.com/react_rmdb/",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "devDependencies": {
+    "vite": "8.4.6",
+    "vitest": "5.1.2",
+    "jsdom": "31.3.0"
+  }
 }

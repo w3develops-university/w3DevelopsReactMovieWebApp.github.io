@@ -60,10 +60,10 @@ class Movie extends Component {
         return (
             <div className="rmdb-movie">
                 <Navigation />
-                <MovieInfo />
+                {this.state.movie && <MovieInfo movie={this.state.movie} />}
                 <MovieInfoBar />
-                <FourColGrid />
-                <Spinner />
+                <FourColGrid>{[]}</FourColGrid>
+                {this.state.loading && <Spinner />}
             </div>
         )
     }

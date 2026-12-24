@@ -6,7 +6,7 @@ import Movie from '../Movie/Movie';
 import NotFound from '../elements/NotFound/NotFound';
 
 const App = () => (
-  <BrowserRouter>
+  <BrowserRouter basename={import.meta.env.BASE_URL}>
     <React.Fragment>
       <Header />
       <Switch>
