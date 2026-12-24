@@ -62,3 +62,5 @@ typings/
 
 # ds_store
 .DS_Store
+
+/build/
